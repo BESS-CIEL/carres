@@ -27,3 +27,25 @@ int CCarre::GetCote() {
 void CCarre::Afficher() {
 	cout << endl << "sx : " << sx << " sy : " << sy << " cote : " << cote;
 }
+
+// on prend un repère de ouest à est et nord à sud
+void CCarre::Deplacer(char direction, int saut) {
+	switch (direction) {
+	case 'n':
+		sy -= saut;
+		break;
+
+	case 's':
+		sy += saut;
+		break;
+
+	case 'o':
+		sx -= saut;
+		break;
+
+	case 'e':
+		sx += saut;
+		break;
+	}
+	
+}

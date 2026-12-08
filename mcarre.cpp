@@ -13,5 +13,7 @@ int main() {
 	carre.Setcote(1);
 	// carre.Afficher();
 	cout << endl << "sx : " << carre.Getsx() << " sy : " << carre.Getsy() << " cote : " << carre.GetCote();
+	carre.Deplacer('n', 2);
+	carre.Afficher();
 	return (EXIT_SUCCESS);
 }
