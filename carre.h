@@ -1,5 +1,21 @@
 #pragma once
 
+
+
+
+
+// ---------------------------------- structures ------------------------------------------------
+
+// structure pou run vecteur
+// membres : coordonnées de déplacement sur x et y
+struct Svecteur {
+	int dx, dy;
+}; 
+
+
+// --------------------------------- CCarre -------------------------------------------
+
+
 // représente tous les carrés
 // Méthodes : setx, sety, setcote: definissent les attributs, afficher : affiche les attributs
 // attributs : coordonnées sx, sy du sommet supérieur gauche, et cote longueur de cote
@@ -44,6 +60,10 @@ public:
 	//   - saut : nombre de pixels de déplacement du carré 
 	// Sortie : Aucune 
 	void Deplacer(char direction, int saut);
+
+
+	// version 2 : prend un vecteur 
+	void Deplacer(Svecteur vecteur);
 
 private:
 	int sx, sy, cote;

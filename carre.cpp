@@ -2,6 +2,8 @@
 #include <iostream>
 using namespace std;
 
+
+// --------------------------------- méthodes de CCarre -------------------------------------------
 void CCarre::Setsx(int sx1) {
 	sx = sx1;
 }
@@ -47,5 +49,9 @@ void CCarre::Deplacer(char direction, int saut) {
 		sx += saut;
 		break;
 	}
-	
+}
+
+void CCarre::Deplacer(Svecteur vecteur) {
+	sx += vecteur.dx;
+	sy += vecteur.dy;
 }
