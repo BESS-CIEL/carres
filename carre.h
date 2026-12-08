@@ -21,6 +21,12 @@ struct Svecteur {
 // attributs : coordonnées sx, sy du sommet supérieur gauche, et cote longueur de cote
 class CCarre {
 public:
+	// constructeur paramétré
+	CCarre(int sx1, int sy1, int cote1);
+	// constructeur par défault ( coordonnées à 0,0 et longueur de cote à 1)
+	CCarre();
+
+
 	// affecte la valeur de sx1 à sx
 	// paramètre d'entrée : coordonnée x 
 	void Setsx(int sx1);
