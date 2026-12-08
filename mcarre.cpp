@@ -16,6 +16,23 @@ int main() {
 	for (int i = 0; i < 4; i++) {
 		carres[i].Afficher();
 	}
+	cout << endl;
+
+	// tests sur carre new
+	CCarre* carre2 = new CCarre(1, 7, 9);
+	carre2->Afficher();
+
+	carre2->Setsx(2);
+	carre2->Afficher();
+
+	cout << endl << "sx : " << carre2->Getsx();
+	
+
+	carre2->Deplacer('e', 3);
+	carre2->Afficher();
+
+	
+	delete carre2;
 	
 
 	
